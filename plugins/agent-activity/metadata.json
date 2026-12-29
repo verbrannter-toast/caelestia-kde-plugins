@@ -1,0 +1,48 @@
+{
+  "id": "agent-activity",
+  "name": "Agent Activity Indicator",
+  "description": "Shows when an agent is driving your desktop: a glowing ring at its last pointer target, a frame around the screen it is working on, and an \"agent working\" pill. Reads the NOCA computer-controller's activity feed; everything stays on this machine.",
+  "version": "0.1.0",
+  "type": "quickshell",
+  "category": "appearance",
+  "author": {
+    "name": "verbrannter-toast",
+    "url": "https://github.com/verbrannter-toast"
+  },
+  "license": "GPL-3.0-or-later",
+  "icon": "touch_app",
+  "keywords": [
+    "noca",
+    "agent",
+    "activity",
+    "indicator",
+    "overlay",
+    "cursor"
+  ],
+  "capabilities": [
+    "network",
+    "files:read"
+  ],
+  "repository": "https://github.com/verbrannter-toast/NOCA-wayland",
+  "settings": [
+    {
+      "id": "controllerUrl",
+      "label": "Controller URL",
+      "type": "text",
+      "default": "",
+      "placeholder": "http://127.0.0.1:8000",
+      "description": "NOCA computer-controller to watch. Leave empty to use http://127.0.0.1:8000.",
+      "group": "Connection",
+      "icon": "link"
+    },
+    {
+      "id": "token",
+      "label": "API token",
+      "type": "text",
+      "default": "",
+      "description": "Bearer token for the controller. Leave empty to read it from ~/.local/state/noca-wayland-bridge/token.",
+      "group": "Connection",
+      "icon": "key"
+    }
+  ]
+}
